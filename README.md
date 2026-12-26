@@ -26,7 +26,7 @@
 ```yaml
 name: Md. Abu Tahshin
 role: Software Engineer (Back-End)
-company: Shikho Technologies Ltd. (Jan 2025 – Present)
+company: Shikho Technologies Ltd. (Dec 2024 – Present)
 location: Dhaka, Bangladesh
 
 highlights:
