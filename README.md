@@ -35,6 +35,7 @@ highlights:
   - Solved 1000+ problems on Codeforces & LeetCode
   - 6th in Bangladesh at IEEEXtreme 17.0 (1162/7091 globally)
   - ICPC Asia Regional Contestant & Lead Organizer of JNU IUPC
+  - Use AI daily for coding, debugging, tests & code review, and verify what it produces
 ```
 
 <!-- TECH STACK -->
