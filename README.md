@@ -13,8 +13,8 @@
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tahshinsharon@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TahshinSharon)
 [![Portfolio](https://img.shields.io/badge/Portfolio-818CF8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tahshinsharon.github.io/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/TahshinSharon)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/TahshinSharon/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/A.T_)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Tahshin)
 
 </div>
 
@@ -76,15 +76,42 @@ highlights:
 <tr>
 <td width="50%">
 
+**<img src="https://img.shields.io/badge/💳-bKash_Mini_App-D12053?style=flat-square" />**
+
+Payments backend for buying Shikho courses inside the bKash mobile wallet app
+
+`Go` `REST` `gRPC` `Redis`
+
+- Sign-in, orders, payment confirmation, subscriptions & enrollment
+- Idempotent enrollment across webhooks & status checks
+- Token exchange & refresh flow that keeps partner credentials on the server
+
+</td>
+<td width="50%">
+
+**<img src="https://img.shields.io/badge/🎁-Yearly_Wrap_2026-F59E0B?style=flat-square" />**
+
+Personalized year in review for each student, released to production in December 2026
+
+`Go` `PostgreSQL` `MongoDB` `Redis` `REST`
+
+- Took over the backend after its first version & completed it alone
+- Migrated **7 MongoDB collections** into **7 PostgreSQL tables**, the largest with **5M+ records**
+- Change-stream pipeline for personalized next-course offers
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
 **<img src="https://img.shields.io/badge/👤-Guest_User_Journey-00E676?style=flat-square" />**
 
 Full guest lifecycle service enabling unauthenticated users to experience content before signup
 
 `Go` `GraphQL` `REST` `MongoDB` `Redis`
 
-- Increased top-of-funnel sign-ups by **~35%**
 - Config-driven lifecycle: device identity, entitlements, rate limiting, phone verification & progress migration
-- Abuse prevention & guest-to-registered data merge handling **100K+ sessions/month**
+- Abuse prevention & guest-to-registered data merge
 
 </td>
 <td width="50%">
@@ -255,7 +282,7 @@ Serverless AI learning assistant on AWS
 
 **B.Sc. in Computer Science & Engineering**
 Jagannath University (JnU), Dhaka
-`2020 - 2024`
+`2019 - 2024`
 
 </td>
 </tr>
