@@ -315,16 +315,13 @@ Jagannath University (JnU), Dhaka
 
 <img width="100%" src="./assets/github-stats/overview.svg" alt="1,510 commits, 63 pull requests and 53 repositories: Shikho Technologies 879 commits, personal and open source 598, CirruScale 33" />
 
+<img width="100%" src="./assets/github-stats/streaks.svg" alt="Across all my work: 1,573 contributions, latest streak 17 days from December 13 to 29, 2026, and longest streak 24 days from July 20 to August 12, 2026" />
+
 <img width="100%" src="./assets/github-stats/commits.svg" alt="Commits per month in 2025 and 2026, split by Shikho, personal and CirruScale work" />
 
+<img width="100%" src="./assets/github-stats/hours.svg" alt="All commits by hour of the day in Dhaka time, most at 12 PM and 4 PM" />
+
 <img width="100%" src="./assets/github-stats/languages.svg" alt="Commits by main language: Go 931, C++ 138, TypeScript 65, other and docs 376" />
-
-<br/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=TahshinSharon&theme=tokyonight&hide_border=true&background=0d1117&ring=818CF8&fire=A78BFA&currStreakLabel=818CF8" />
-<img width="32%" alt="Commits by hour of the day" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TahshinSharon&theme=tokyonight&timeZone=Asia/Dhaka&bg_color=0d1117&border_color=0d1117&title_color=818CF8&text_color=c9d1d9&icon_color=818CF8&chart_color=818CF8" />
-
-<img width="60%" src="https://github-readme-activity-graph.vercel.app/graph?username=TahshinSharon&bg_color=0d1117&color=818CF8&line=4F46E5&point=C4B5FD&area=true&area_color=818CF8&hide_border=true" />
 
 </div>
 
