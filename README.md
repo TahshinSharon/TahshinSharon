@@ -313,13 +313,27 @@ Jagannath University (JnU), Dhaka
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=TahshinSharon&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&title_color=818CF8&icon_color=818CF8&text_color=c9d1d9" />
+<img width="80%" alt="Total contributions, public repositories and contributions over the last year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TahshinSharon&theme=tokyonight&bg_color=0d1117&border_color=0d1117&title_color=818CF8&text_color=c9d1d9&icon_color=818CF8&chart_color=818CF8" />
+
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=TahshinSharon&theme=tokyonight&hide_border=true&background=0d1117&ring=818CF8&fire=A78BFA&currStreakLabel=818CF8" />
 
-<img width="60%" src="https://github-readme-activity-graph.vercel.app/graph?username=TahshinSharon&bg_color=0d1117&color=818CF8&line=4F46E5&point=C4B5FD&area=true&area_color=818CF8&hide_border=true" />
+<img width="32%" alt="Stars, commits, pull requests and issues" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TahshinSharon&theme=tokyonight&bg_color=0d1117&border_color=0d1117&title_color=818CF8&text_color=c9d1d9&icon_color=818CF8&chart_color=818CF8" />
+<img width="32%" alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TahshinSharon&theme=tokyonight&bg_color=0d1117&border_color=0d1117&title_color=818CF8&text_color=c9d1d9&icon_color=818CF8&chart_color=818CF8" />
+<img width="32%" alt="Commits by hour of the day" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TahshinSharon&theme=tokyonight&timeZone=Asia/Dhaka&bg_color=0d1117&border_color=0d1117&title_color=818CF8&text_color=c9d1d9&icon_color=818CF8&chart_color=818CF8" />
 
-<!-- TROPHIES -->
-<img width="80%" src="https://github-profile-trophy.vercel.app/?username=TahshinSharon&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=5" />
+<br/><br/>
+
+**🏢 My work at Shikho Technologies** (private repositories)
+
+<img alt="Pull requests opened: 60" src="https://img.shields.io/badge/Pull_requests_opened-60-818CF8?style=for-the-badge&labelColor=0d1117" />
+<img alt="Pull requests merged: 56" src="https://img.shields.io/badge/Pull_requests_merged-56-818CF8?style=for-the-badge&labelColor=0d1117" />
+<img alt="Backend repositories: 6" src="https://img.shields.io/badge/Backend_repositories-6-818CF8?style=for-the-badge&labelColor=0d1117" />
+
+<sub>Counted on GitHub from November 8 to December 29, 2026</sub>
+
+<br/>
+
+<img width="60%" src="https://github-readme-activity-graph.vercel.app/graph?username=TahshinSharon&bg_color=0d1117&color=818CF8&line=4F46E5&point=C4B5FD&area=true&area_color=818CF8&hide_border=true" />
 
 </div>
 
