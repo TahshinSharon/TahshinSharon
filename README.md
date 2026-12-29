@@ -325,11 +325,10 @@ Jagannath University (JnU), Dhaka
 
 **🏢 My work at Shikho Technologies** (private repositories)
 
-<img alt="Pull requests opened: 60" src="https://img.shields.io/badge/Pull_requests_opened-60-818CF8?style=for-the-badge&labelColor=0d1117" />
-<img alt="Pull requests merged: 56" src="https://img.shields.io/badge/Pull_requests_merged-56-818CF8?style=for-the-badge&labelColor=0d1117" />
-<img alt="Backend repositories: 6" src="https://img.shields.io/badge/Backend_repositories-6-818CF8?style=for-the-badge&labelColor=0d1117" />
+<img alt="Commits: 879" src="https://img.shields.io/badge/Commits-879-818CF8?style=for-the-badge&labelColor=0d1117" />
+<img alt="Repositories: 20" src="https://img.shields.io/badge/Repositories-20-818CF8?style=for-the-badge&labelColor=0d1117" />
 
-<sub>Counted on GitHub from November 8 to December 29, 2026</sub>
+<sub>Counted on GitHub from February 5, 2025 to December 29, 2026, without merge commits</sub>
 
 <br/>
 
