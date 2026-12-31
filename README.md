@@ -96,7 +96,7 @@ Personalized year in review for each student, released to production in December
 `Go` `PostgreSQL` `MongoDB` `Redis` `REST`
 
 - Took over the backend after its first version & completed it alone
-- Migrated **7 MongoDB collections** into **7 PostgreSQL tables**, the largest with **5M+ records**
+- Migrated **7 MongoDB collections** into **7 PostgreSQL tables**, and built the wraps from activity data that includes a **117M-record** table
 - Change-stream pipeline for personalized next-course offers
 
 </td>
