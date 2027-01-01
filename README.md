@@ -313,15 +313,15 @@ Jagannath University (JnU), Dhaka
 
 <div align="center">
 
-<img width="100%" src="./assets/github-stats/overview.svg" alt="1,510 commits, 63 pull requests and 53 repositories: Shikho Technologies 879 commits, personal and open source 598, CirruScale 33" />
+<img width="100%" src="./assets/github-stats/overview.svg" alt="1,532 commits, 63 pull requests and 55 repositories: Shikho Technologies 878 commits, personal and open source 621, CirruScale 33" />
 
-<img width="100%" src="./assets/github-stats/streaks.svg" alt="Across all my work: 1,573 contributions, latest streak 17 days from December 13 to 29, 2026, and longest streak 24 days from July 20 to August 12, 2026" />
+<img width="100%" src="./assets/github-stats/streaks.svg" alt="Across all my work: 1,595 contributions, current streak 20 days from Dec 13, 2026 to Jan 1, 2027, and longest streak 24 days from Jul 20, 2026 to Aug 12, 2026" />
 
-<img width="100%" src="./assets/github-stats/commits.svg" alt="Commits per month in 2025 and 2026, split by Shikho, personal and CirruScale work" />
+<img width="100%" src="./assets/github-stats/commits.svg" alt="Commits per month over the last two years, split by Shikho, personal and CirruScale work" />
 
 <img width="100%" src="./assets/github-stats/hours.svg" alt="All commits by hour of the day in Dhaka time, most at 12 PM and 4 PM" />
 
-<img width="100%" src="./assets/github-stats/languages.svg" alt="Commits by main language: Go 931, C++ 138, TypeScript 65, other and docs 376" />
+<img width="100%" src="./assets/github-stats/languages.svg" alt="Commits by main language: Go 933, C++ 138, TypeScript 67, other and docs 394" />
 
 </div>
 
